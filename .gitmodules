@@ -1,0 +1,6 @@
+[submodule "backend/TripoSR"]
+	path = backend/TripoSR
+	url = https://github.com/VAST-AI-Research/TripoSR.git
+[submodule "backend/torchmcubes"]
+	path = backend/torchmcubes
+	url = https://github.com/tatsy/torchmcubes.git

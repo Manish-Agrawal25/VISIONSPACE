@@ -1,0 +1,412 @@
+[
+    {
+        "category":  "beds",
+        "label":  "Bed King",
+        "url":  "/models/beds/Bed%20King.glb"
+    },
+    {
+        "category":  "beds",
+        "label":  "Bed Single",
+        "url":  "/models/beds/Bed%20Single.glb"
+    },
+    {
+        "category":  "beds",
+        "label":  "Bunk Bed",
+        "url":  "/models/beds/Bunk%20Bed.glb"
+    },
+    {
+        "category":  "chairs",
+        "label":  "Chair",
+        "url":  "/models/chairs/Chair.glb"
+    },
+    {
+        "category":  "chairs",
+        "label":  "Chair-Rlyhe93NNe",
+        "url":  "/models/chairs/Chair-Rlyhe93NNe.glb"
+    },
+    {
+        "category":  "chairs",
+        "label":  "Stool",
+        "url":  "/models/chairs/Stool.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Bathroom Sink",
+        "url":  "/models/other/Bathroom%20Sink.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Bathroom Toilet Paper",
+        "url":  "/models/other/Bathroom%20Toilet%20Paper.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Bathtub",
+        "url":  "/models/other/Bathtub.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Cactus",
+        "url":  "/models/other/Cactus.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Ceiling Light",
+        "url":  "/models/other/Ceiling%20Light.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Column Round",
+        "url":  "/models/other/Column%20Round.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Curtains Double",
+        "url":  "/models/other/Curtains%20Double.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Dead Houseplant",
+        "url":  "/models/other/Dead%20Houseplant.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Door",
+        "url":  "/models/other/Door.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Door Double",
+        "url":  "/models/other/Door%20Double.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Door-8it1hH1oRu",
+        "url":  "/models/other/Door-8it1hH1oRu.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Door-atrxVW0q9N",
+        "url":  "/models/other/Door-atrxVW0q9N.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Door-b0AIfzp6VL",
+        "url":  "/models/other/Door-b0AIfzp6VL.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Door-ihXwSN12P1",
+        "url":  "/models/other/Door-ihXwSN12P1.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Door-KGt4ztcKrM",
+        "url":  "/models/other/Door-KGt4ztcKrM.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Door-LI93WgnjyS",
+        "url":  "/models/other/Door-LI93WgnjyS.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Door-xuFNaNLzfE",
+        "url":  "/models/other/Door-xuFNaNLzfE.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Drawer",
+        "url":  "/models/other/Drawer.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Drawer-8xZQEZL2w3",
+        "url":  "/models/other/Drawer-8xZQEZL2w3.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Drawer-G1H0wnCHQf",
+        "url":  "/models/other/Drawer-G1H0wnCHQf.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Drawer-N3ERi89OeO",
+        "url":  "/models/other/Drawer-N3ERi89OeO.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Drawer-T4uDbyP90C",
+        "url":  "/models/other/Drawer-T4uDbyP90C.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Fireplace",
+        "url":  "/models/other/Fireplace.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Houseplant",
+        "url":  "/models/other/Houseplant.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Houseplant-bfLOqIV5uP",
+        "url":  "/models/other/Houseplant-bfLOqIV5uP.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Houseplant-dveIJ0xNpX",
+        "url":  "/models/other/Houseplant-dveIJ0xNpX.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Houseplant-f6GPjbEgg0",
+        "url":  "/models/other/Houseplant-f6GPjbEgg0.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Houseplant-IBLX2Jz90O",
+        "url":  "/models/other/Houseplant-IBLX2Jz90O.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Houseplant-VtJh4Irl4w",
+        "url":  "/models/other/Houseplant-VtJh4Irl4w.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Kitchen Fridge",
+        "url":  "/models/other/Kitchen%20Fridge.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Kitchen Sink",
+        "url":  "/models/other/Kitchen%20Sink.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Lamp",
+        "url":  "/models/other/Lamp.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Light Ceiling",
+        "url":  "/models/other/Light%20Ceiling.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Light Ceiling Single",
+        "url":  "/models/other/Light%20Ceiling%20Single.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Light Ceiling-NNlnaiDJIh",
+        "url":  "/models/other/Light%20Ceiling-NNlnaiDJIh.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Light Ceiling-ToOLJDO5FI",
+        "url":  "/models/other/Light%20Ceiling-ToOLJDO5FI.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Light Chandelier",
+        "url":  "/models/other/Light%20Chandelier.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Light Cube",
+        "url":  "/models/other/Light%20Cube.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Light Cube-gJpALEpLcy",
+        "url":  "/models/other/Light%20Cube-gJpALEpLcy.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Light Floor",
+        "url":  "/models/other/Light%20Floor.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Light Floor-eBQtooeh43",
+        "url":  "/models/other/Light%20Floor-eBQtooeh43.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Light Icosahedron",
+        "url":  "/models/other/Light%20Icosahedron.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Light Stand",
+        "url":  "/models/other/Light%20Stand.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Night Stand",
+        "url":  "/models/other/Night%20Stand.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Night Stand-08S1j15Jcx",
+        "url":  "/models/other/Night%20Stand-08S1j15Jcx.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Night Stand-7cobkfclNv",
+        "url":  "/models/other/Night%20Stand-7cobkfclNv.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Oven",
+        "url":  "/models/other/Oven.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Round Rug",
+        "url":  "/models/other/Round%20Rug.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Rug",
+        "url":  "/models/other/Rug.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Square Plate",
+        "url":  "/models/other/Square%20Plate.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Toilet",
+        "url":  "/models/other/Toilet.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Toilet Paper stack",
+        "url":  "/models/other/Toilet%20Paper%20stack.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Towel Rack",
+        "url":  "/models/other/Towel%20Rack.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Trashcan",
+        "url":  "/models/other/Trashcan.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Trashcan Large",
+        "url":  "/models/other/Trashcan%20Large.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Trashcan Small",
+        "url":  "/models/other/Trashcan%20Small.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Trashcan Small-ZWYTK2SmBA",
+        "url":  "/models/other/Trashcan%20Small-ZWYTK2SmBA.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Trashcan-XSwahu252t",
+        "url":  "/models/other/Trashcan-XSwahu252t.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Washing Machine",
+        "url":  "/models/other/Washing%20Machine.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Window Large",
+        "url":  "/models/other/Window%20Large.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Window Round",
+        "url":  "/models/other/Window%20Round.glb"
+    },
+    {
+        "category":  "other",
+        "label":  "Window Small",
+        "url":  "/models/other/Window%20Small.glb"
+    },
+    {
+        "category":  "sofas",
+        "label":  "Couch Large",
+        "url":  "/models/sofas/Couch%20Large.glb"
+    },
+    {
+        "category":  "sofas",
+        "label":  "Couch Medium",
+        "url":  "/models/sofas/Couch%20Medium.glb"
+    },
+    {
+        "category":  "sofas",
+        "label":  "Couch Medium-mWgQ94zhDZ",
+        "url":  "/models/sofas/Couch%20Medium-mWgQ94zhDZ.glb"
+    },
+    {
+        "category":  "sofas",
+        "label":  "Couch Small",
+        "url":  "/models/sofas/Couch%20Small.glb"
+    },
+    {
+        "category":  "sofas",
+        "label":  "Couch Small-X9msj0gtb5",
+        "url":  "/models/sofas/Couch%20Small-X9msj0gtb5.glb"
+    },
+    {
+        "category":  "sofas",
+        "label":  "L Couch",
+        "url":  "/models/sofas/L%20Couch.glb"
+    },
+    {
+        "category":  "storage",
+        "label":  "Shelf Large",
+        "url":  "/models/storage/Shelf%20Large.glb"
+    },
+    {
+        "category":  "storage",
+        "label":  "Shelf Small",
+        "url":  "/models/storage/Shelf%20Small.glb"
+    },
+    {
+        "category":  "storage",
+        "label":  "Shelf Small-TfdgUV2RYe",
+        "url":  "/models/storage/Shelf%20Small-TfdgUV2RYe.glb"
+    },
+    {
+        "category":  "tables",
+        "label":  "Light Desk",
+        "url":  "/models/tables/Light%20Desk.glb"
+    },
+    {
+        "category":  "tables",
+        "label":  "Table Lamp",
+        "url":  "/models/tables/Table%20Lamp.glb"
+    },
+    {
+        "category":  "tables",
+        "label":  "Table Round Large",
+        "url":  "/models/tables/Table%20Round%20Large.glb"
+    },
+    {
+        "category":  "tables",
+        "label":  "Table Round Small",
+        "url":  "/models/tables/Table%20Round%20Small.glb"
+    },
+    {
+        "category":  "tables",
+        "label":  "Table Round Small-57W671WvS2",
+        "url":  "/models/tables/Table%20Round%20Small-57W671WvS2.glb"
+    }
+]

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# TripoSR model files
+backend/tripoSR/checkpoints/
+backend/tripoSR/weights/
+backend/tripoSR/output/
+
+# Generated 3D files
+*.glb
+*.gltf
+*.obj
+*.ply
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+
+# Local database
+backend/data/visionspace.db
+backend/data/*.db
