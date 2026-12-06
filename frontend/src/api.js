@@ -1,3 +1,4 @@
+const API_BASE = 'https://visionspace-2a0m.onrender.com'
 const TOKEN_KEY = 'vs_token'
 
 export const getToken = () => {
@@ -29,7 +30,7 @@ export async function request(url, { method = 'GET', json, body, headers = {}, r
   }
   let res
   try {
-    res = await fetch(url, { method, headers: h, body: payload })
+    res = await fetch(`${API_BASE}${url}`, { method, headers: h, body: payload })
   } catch {
     throw new Error('Cannot reach the server. Is the backend running?')
   }
