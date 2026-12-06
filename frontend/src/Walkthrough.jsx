@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef } from 'react'
 import { useFrame, useThree } from '@react-three/fiber'
-import { PLAYER_RADIUS, findSpawn, furnitureObstacles, resolveCollisions, wallObstacles } from './collision.js'
-import { footprints } from './Furniture.jsx'
+import { PLAYER_RADIUS, findSpawn, resolveCollisions, wallObstacles } from './collision.js'
+
 
 export const EYE_HEIGHT = 1.65
 const WALK = 1.7
@@ -15,9 +15,9 @@ export default function Walkthrough({ resolved, items, bounds }) {
   const state = useRef(null)
   const keys = useRef(new Set())
   const obstacles = useMemo(
-    () => [...wallObstacles(resolved), ...furnitureObstacles(items, footprints)],
-    [resolved, items],
-  )
+  () => wallObstacles(resolved),
+  [resolved],
+)
   const live = useRef({ obstacles, bounds })
   live.current = { obstacles, bounds }
 
